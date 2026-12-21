@@ -17,4 +17,4 @@ A housing listing web application built with **Angular** and **TypeScript** that
 ## How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/AKSHIT-KANSARA-repositories-copilot/first-app.git](https://github.com/AKSHIT-KANSARA-repositories-copilot/first-app.git)
+   git clone https://github.com/AKSHIT-KANSARA-repositories-copilot/first-app.git

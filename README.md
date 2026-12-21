@@ -1,4 +1,4 @@
-# Homes Listing App (`first-app`)
+# Homes Listing App (first-app)
 
 A housing listing web application built with **Angular** and **TypeScript** that displays housing locations, supports browsing details, and manages property data through a service layer and local JSON data source.
 
@@ -15,6 +15,10 @@ A housing listing web application built with **Angular** and **TypeScript** that
 - Structured mock dataset included in `db.json`
 
 ## How to Run Locally
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AKSHIT-KANSARA-repositories-copilot/first-app.git
+```bash
+git clone [https://github.com/AKSHIT-KANSARA-repositories-copilot/first-app.git](https://github.com/AKSHIT-KANSARA-repositories-copilot/first-app.git)
+cd first-app
+npm install
+ng serve
+```
+Open `http://localhost:4200/` in your browser.
